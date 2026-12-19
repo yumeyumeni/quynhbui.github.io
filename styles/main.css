@@ -57,7 +57,7 @@ header{
   background-color: black;
   flex: 1 0 100%;
   padding: 10px;
-  background-image: url(../images/taoyinheader.jpg);
+  background-image: url(../taoyinheader.jpg);
 }
 
 nav{
@@ -154,7 +154,7 @@ ul{
   header{
     flex: none;
     height: 50px;
-    background-image url(../images/taoyinheader.jpg);
+    background-image url(../taoyinheader.jpg);
   }
 
   .container{
