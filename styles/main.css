@@ -1,1 +1,179 @@
+/* reset css */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+body{
+  background-color: #cccccc;
+  font-family: "Poiret One", sans-serif;
+  color: #000000;
+  font-size: 100%; /* 16px default font size | 1cm = 100% default font size */
+  font-weight: bolder;
+}
+
+h1{
+  font-size: 2.25em; /* 36px or 225% */
+  font-weight: bolder;
+}
+
+h2{
+  font-size: 2.125em; /* 34px */
+  font-weight: bolder;
+}
+
+
+h3{
+  font-size: 2em;
+  font-weight: bolder;
+  margin-bottom: 8px;
+}
+
+p{
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+/* make images responsive */
+img{
+  max-width: 100%
+}
+
+.container{
+  background-color: #ffffff;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+
+  display: flex;
+  flex-wrap: wrap;
+
+
+}
+
+header{
+  height: 200px;
+  background-color: black;
+  flex: 1 0 100%;
+  padding: 10px;
+  background-image: url(../images/taoyinheader.jpg);
+}
+
+nav{
+  background-color: #6699CC;
+  flex: 1 0 100%;
+}
+
+ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  
+  padding: 10px;
+}
+
+a:link, a:visited{
+  color: black;
+  background-color: #E7EFF5;
+  text-decoration: none;
+  display: block;
+  padding: 5px 10px 5px 10px;
+  margin-right: 10px;
+
+  border-radius: 10px;
+}
+
+a:hover, a:active{
+  /* color: #00ffff; */
+  background-color: #333333;
+}
+
+
+main{
+  background-color: #E7EFF5;
+  flex: 1 1 70%; /* 800px */
+  padding: 10px;
+
+}
+
+.portfolio{
+  display: flex;
+  justify-content: space-around;
+}
+
+aside{
+  background-color: #6699CC;
+  flex: 1 1 30%; /* 400px */
+  padding: 10px;
+}
+
+footer{
+  background-color: #6699CC;
+  flex: 1 0 100%;
+  padding-left: 10px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+
+/* media query to check for tablet screens 800px or smaller */
+@media (max-width: 800px) {
+  body {
+    background-color: #333333;
+  }
+
+  header{
+    height: 100px;
+  }
+
+ul{
+  justify-content: end;
+}
+
+  a:link, a:visited{
+  padding: 10px 20px 10px 20px;
+  margin-right: 20px;
+  }
+
+  main {
+    flex: 1 1 60%;
+  }
+
+  aside{
+  flex: 1 1 40%
+  }
+}
+
+/* media query for mobile screens 600px or smaller */
+@media (max-width: 600px){
+
+  body{
+    background-color: black;
+  }
+
+  header{
+    flex: none;
+    height: 50px;
+    background-image url(../images/taoyinheader.jpg);
+  }
+
+  .container{
+    flex-direction: column;
+  }
+
+  ul{
+    flex-direction: column;
+    /* display: none */
+  }
+
+  a:link, a:visited{
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+footer{
+  text-align: center;
+}
+
+
+}
