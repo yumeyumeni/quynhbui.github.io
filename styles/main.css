@@ -7,26 +7,26 @@
 
 body{
   background-color: #cccccc;
-  font-family: "Poiret One", sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: #000000;
   font-size: 100%; /* 16px default font size | 1cm = 100% default font size */
-  font-weight: bold;
+  font-weight: normal;
 }
 
 h1{
   font-size: 2.25em; /* 36px or 225% */
-  font-weight: bolder;
+  font-weight: bold;
 }
 
 h2{
   font-size: 2.125em; /* 34px */
-  font-weight: bolder;
+  font-weight: bold;
 }
 
 
 h3{
   font-size: 2em;
-  font-weight: bolder;
+  font-weight: bold;
   margin-bottom: 8px;
 }
 
